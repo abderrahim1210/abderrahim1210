@@ -1,95 +1,151 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Abderrahim;Full+Stack+Developer+%7C+Laravel+%26+React;Digital+%26+AI+Graduate;Building+clean%2C+scalable+web+apps" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:6366f1&height=220&section=header&text=Hey,%20I'm%20Abderrahim%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Web%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=abderrahim1210&label=Profile%20views&color=2563eb&style=flat" alt="views" />
-  <img src="https://img.shields.io/github/followers/abderrahim1210?style=flat&color=2563eb" alt="followers" />
-</p>
+<!-- <a href="https://github.com/abderrahim1210">
+  <img src="https://komarev.com/ghpvc/?username=abderrahim1210&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile views"/> -->
+</a>
+<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" alt="Open to work"/>
+<img src="https://img.shields.io/badge/Based%20in-Morocco%20🇲🇦-blue?style=for-the-badge" alt="Location"/>
+
+<br/>
+
+<a href="https://github.com/abderrahim1210">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Laravel+%2B+React+%2B+TypeScript;Turning+Ideas+Into+Clean+Code;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+</a>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## 🧭 About Me
 
-- 🎓 Graduate in **Digital Development – Web Full Stack** (OFPPT)
-- 🚀 I build modern web applications with **Laravel** and **React**
-- 🔍 Open to **job and internship opportunities** as a Full Stack Developer
-- 📚 Passionate about continuous learning and hands-on projects
-- 🌍 Languages: Arabic (Darija) · French · English
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/YOUR-LINK) · [Email](mailto:YOUR-EMAIL@gmail.com)
+<p align="left">
+  💻 Passionate about writing <b>clean, type-safe, and scalable code</b><br/>
+  🚀 Focused on building complete products — from database design to pixel-perfect UI<br/>
+  🎨 When I step away from the keyboard, you'll find me <b>drawing</b> — it keeps the creative side of my brain just as sharp as the technical one<br/>
+  🌱 Constantly exploring new tools across the <b>Laravel</b>, <b>React</b>, and <b>TypeScript</b> ecosystems<br/>
+  💬 Open to internships, collaborations, and interesting full-stack challenges
+</p>
 
----
+<br/>
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-**Frontend**
+**Languages & Core**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,php&theme=dark" />
 
-**Backend**
+<br/><br/>
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Frontend & Backend**
 
-**Tools**
+<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,laravel,bootstrap&theme=dark" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<br/><br/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb&theme=dark" />
+
+<br/><br/>
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman&theme=dark" />
 
 </div>
 
----
+<br/>
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Pixora**](https://github.com/abderrahim1210/pixora) | Photo-sharing platform | Laravel · React · MySQL |
-| [**Wallgo**](https://github.com/abderrahim1210/wallgo) | Reels app with music integration (Audius API) | React · REST API |
+<div align="center">
 
-> 💡 Replace the links and stacks with the real details of your repos.
+<table>
+<tr>
+<td width="50%">
 
----
+### 📸 [Pixora](https://github.com/abderrahim1210)
+Final-year full-stack photography platform enabling users to showcase, share, and discover photography work through a modern, responsive interface.
+
+`Laravel` `React` `TypeScript` `Tailwind CSS` `PostgreSQL`
+
+</td>
+<td width="50%">
+
+### ☁️ [DeluxeUpload](https://github.com/abderrahim1210)
+A dedicated cloud storage and file management application built for secure, organized, and seamless file handling.
+
+`TypeScript` `Node.js` `Express` `MongoDB`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📚 [Bookly](https://github.com/abderrahim1210)
+An e-commerce online bookstore built to deliver a smooth shopping experience, from catalog browsing to checkout.
+
+`WordPress` `WooCommerce` `Elementor`
+
+</td>
+<td width="50%">
+
+### ✨ More on the way
+Currently building and refining new full-stack projects — check back for updates, or explore the pinned repositories below.
+
+`Always Building`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abderrahim1210&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim1210&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=abderrahim1210&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&bg_color=0d1117" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim1210&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1&text_color=c9d1d9&bg_color=0d1117" width="35%"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=abderrahim1210&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abderrahim1210&theme=tokyonight&hide_border=true&background=0D1117&ring=6366f1&fire=6366f1&currStreakLabel=6366f1" width="60%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim1210&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6366f1&line=6366f1&point=ffffff" width="90%"/>
 
 </div>
 
----
+<br/>
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINK)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-PORTFOLIO.com)
+<a href="https://github.com/abderrahim1210">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:abderrahilkhaliali@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/abderrahim-khali-ali-b5865734b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<br/>
+<br/><br/>
 
-⭐ *"Code is like humor. When you have to explain it, it's bad."*
+<em>💡 "Clean code always looks like it was written by someone who cares." — Robert C. Martin</em>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:1e3a8a&height=100&section=footer" width="100%"/>
 
 </div>
