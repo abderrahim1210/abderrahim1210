@@ -1,112 +1,151 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0a2a4a&height=180&text=ABDERRAHIM%20KHALI%20ALI&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Web%20Developer%20%C2%B7%20Laravel%20%C2%B7%20React%20%C2%B7%20TypeScript&descSize=16&descAlignY=68" width="100%" alt="Abderrahim Khali Ali, Full-Stack Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:6366f1&height=220&section=header&text=Hey,%20I'm%20Abderrahim%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Web%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0078ff?style=for-the-badge)](https://www.linkedin.com/in/abderrahim-khali-ali-b5865734b/)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=0078ff)](mailto:abderrahimkhaliali@gmail.com)
-![Open to work](https://img.shields.io/badge/Open_to_Work-0d1117?style=for-the-badge)
+<!-- <a href="https://github.com/abderrahim1210">
+  <img src="https://komarev.com/ghpvc/?username=abderrahim1210&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile views"/> -->
+</a>
+<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" alt="Open to work"/>
+<img src="https://img.shields.io/badge/Based%20in-Morocco%20🇲🇦-blue?style=for-the-badge" alt="Location"/>
+
+<br/>
+
+<a href="https://github.com/abderrahim1210">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Laravel+%2B+React+%2B+TypeScript;Turning+Ideas+Into+Clean+Code;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+</a>
 
 </div>
 
 <br/>
 
-## Profile
+## 🧭 About Me
 
-I design and ship **full-stack web applications** end to end: database schema, REST API, real-time layer, interface and deployment. Based in **Casablanca, Morocco**.
-
-| Area | What I work with |
-|:--|:--|
-| **Product engineering** | Laravel APIs, React and TypeScript front ends |
-| **Real-time** | WebSockets with Laravel Reverb, WebRTC calls |
-| **Infrastructure** | Debian self-hosting, Nginx, CI/CD with GitHub Actions |
-| **Interface** | Responsive, dark and minimalist UI |
+<p align="left">
+  💻 Passionate about writing <b>clean, type-safe, and scalable code</b><br/>
+  🚀 Focused on building complete products — from database design to pixel-perfect UI<br/>
+  🎨 When I step away from the keyboard, you'll find me <b>drawing</b> — it keeps the creative side of my brain just as sharp as the technical one<br/>
+  🌱 Constantly exploring new tools across the <b>Laravel</b>, <b>React</b>, and <b>TypeScript</b> ecosystems<br/>
+  💬 Open to internships, collaborations, and interesting full-stack challenges
+</p>
 
 <br/>
 
-## Selected Work
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+**Languages & Core**
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,php&theme=dark" />
+
+<br/><br/>
+
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,laravel,bootstrap&theme=dark" />
+
+<br/><br/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb&theme=dark" />
+
+<br/><br/>
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman&theme=dark" />
+
+</div>
+
+<br/>
+
+## 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### WallGo
-**Social and real-time messaging platform**
+### 📸 [Pixora](https://github.com/abderrahim1210)
+Final-year full-stack photography platform enabling users to showcase, share, and discover photography work through a modern, responsive interface.
 
-Audio and video calls, stories, reels, groups and pages.
-
-`Laravel` `PostgreSQL` `Reverb` `React` `TypeScript` `WebRTC`
-
-[**Live demo →**](https://wallgo.apps-web-dev.workers.dev)
+`Laravel` `React` `TypeScript` `Tailwind CSS` `PostgreSQL`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### Pixora
-**Photography marketplace**
+### ☁️ [DeluxeUpload](https://github.com/abderrahim1210)
+A dedicated cloud storage and file management application built for secure, organized, and seamless file handling.
 
-Photo editing, Google sign-in and role-based dashboards.
-
-`Laravel` `React` `MySQL` `TanStack Query` `Cloudinary`
-
-[**Live demo →**](https://pixora-brf.pages.dev) · [**Code →**](https://github.com/abderrahim1210/pixora)
+`TypeScript` `Node.js` `Express` `MongoDB`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### DeluxeUpload
-**Cloud storage and file sharing**
-
-Secure upload, management and sharing of files.
-
-`PHP` `JavaScript`
-
-[**Code →**](https://github.com/abderrahim1210/deluxeupload)
-
-</td>
-<td width="50%" valign="top">
-
-### Bookly
-**Online bookstore**
-
-Shopping experience from catalog to checkout.
+### 📚 [Bookly](https://github.com/abderrahim1210)
+An e-commerce online bookstore built to deliver a smooth shopping experience, from catalog browsing to checkout.
 
 `WordPress` `WooCommerce` `Elementor`
+
+</td>
+<td width="50%">
+
+### ✨ More on the way
+Currently building and refining new full-stack projects — check back for updates, or explore the pinned repositories below.
+
+`Always Building`
 
 </td>
 </tr>
 </table>
 
+</div>
+
 <br/>
 
-## Toolbox
+## 📊 GitHub Stats
 
 <div align="center">
 
-| Frontend | <img src="https://skillicons.dev/icons?i=ts,js,react,redux,tailwind,sass,bootstrap&theme=dark" alt="Frontend tools" /> |
-|:--:|:--|
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" alt="Backend tools" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis&theme=dark" alt="Databases" /> |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=linux,debian,nginx,docker,githubactions,cloudflare,git&theme=dark" alt="DevOps tools" /> |
+<img src="https://github-readme-stats.vercel.app/api?username=abderrahim1210&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&bg_color=0d1117" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim1210&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1&text_color=c9d1d9&bg_color=0d1117" width="35%"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abderrahim1210&theme=tokyonight&hide_border=true&background=0D1117&ring=6366f1&fire=6366f1&currStreakLabel=6366f1" width="60%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim1210&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6366f1&line=6366f1&point=ffffff" width="90%"/>
 
 </div>
 
 <br/>
 
-## GitHub Activity
+## 🤝 Let's Connect
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abderrahim1210&show_icons=true&theme=github_dark&title_color=0078ff&icon_color=0078ff&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim1210&layout=compact&theme=github_dark&title_color=0078ff&hide_border=true" />
+<a href="https://github.com/abderrahim1210">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:abderrahilkhaliali@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/abderrahim-khali-ali-b5865734b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-</div>
+<br/><br/>
 
-<br/>
+<em>💡 "Clean code always looks like it was written by someone who cares." — Robert C. Martin</em>
 
-<div align="center">
+<br/><br/>
 
-**Have a role or a project in mind?** [Let's talk →](mailto:abderrahimkhaliali@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:1e3a8a&height=100&section=footer" width="100%"/>
 
 </div>
