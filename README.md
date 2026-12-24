@@ -120,10 +120,6 @@ Currently building and refining new full-stack projects — check back for updat
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim1210&theme=github-compact&hide_border=true&bg_color=0D1117&color=0078ff&line=0078ff&point=ffffff" width="90%" alt="Contribution activity graph" />
-
-<br/>
-
 ## 🤝 Let's Connect
 
 <div align="center">
