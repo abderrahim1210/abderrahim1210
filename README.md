@@ -1,151 +1,39 @@
-<div align="center">
+Act as a senior developer relations engineer and technical copywriter. Write a clean, modern, and recruiter-ready GitHub Profile README.md in English for my GitHub account: https://github.com/abderrahim1210
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:6366f1&height=220&section=header&text=Hey,%20I'm%20Abderrahim%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Web%20Developer&descAlignY=55&descSize=18" width="100%"/>
+### About Me
+- Name: Abderrahim
+- Role: Full-Stack Web Developer (Digital Development – Web Full Stack)
+- Location: Casablanca / Bouskoura, Morocco
+- Focus: Building clean, scalable full-stack web apps, real-time systems, polished dark/minimalist UIs, and experimenting with Linux self-hosting & DevOps.
 
-<!-- <a href="https://github.com/abderrahim1210">
-  <img src="https://komarev.com/ghpvc/?username=abderrahim1210&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile views"/> -->
-</a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" alt="Open to work"/>
-<img src="https://img.shields.io/badge/Based%20in-Morocco%20🇲🇦-blue?style=for-the-badge" alt="Location"/>
+### Tech Stack
+- **Backend:** PHP, Laravel (Sanctum, Socialite, Reverb, Intervention Image), Node.js, Express.js, REST APIs
+- **Frontend:** TypeScript, JavaScript, React, Redux Toolkit, TanStack Query, Tailwind CSS, SCSS, Bootstrap
+- **Databases:** PostgreSQL, MySQL, MariaDB, MongoDB (Mongoose)
+- **Cloud, Media & Real-Time:** Cloudinary, WebRTC, Laravel Reverb (WebSockets)
+- **DevOps & Tools:** Docker, Docker Compose, Git, GitHub Actions, Nginx, Debian Linux self-hosting, Tailscale Funnel, Cloudflare Pages, VS Code
 
-<br/>
+### Featured Projects (include a clean showcase section)
+1. **WallGo** — Full-stack social media & real-time messaging platform (Laravel API, PostgreSQL, Laravel Reverb, React, TypeScript, Tailwind CSS, WebRTC audio/video calls, stories, reels, groups/pages, Cloudinary uploads).
+2. **Pixora** — Full-stack photography & photo-editing marketplace platform (Laravel, React, MySQL, TanStack Query, Cloudinary, Google OAuth, role-based dashboards).
+   - Repo: https://github.com/abderrahim1210/pixora
+3. **DeluxeUpload** — Cloud storage & secure file-sharing web application (PHP, JavaScript).
+   - Repo: https://github.com/abderrahim1210/deluxeupload
 
-<a href="https://github.com/abderrahim1210">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Laravel+%2B+React+%2B+TypeScript;Turning+Ideas+Into+Clean+Code;Always+Learning%2C+Always+Building" alt="Typing SVG" />
-</a>
+### Links & Contact
+- GitHub: https://github.com/abderrahim1210
+- LinkedIn: [YOUR_LINKEDIN_URL]
+- Portfolio: [YOUR_PORTFOLIO_URL]
+- Email: [YOUR_EMAIL]
 
-</div>
-
-<br/>
-
-## 🧭 About Me
-
-<p align="left">
-  💻 Passionate about writing <b>clean, type-safe, and scalable code</b><br/>
-  🚀 Focused on building complete products — from database design to pixel-perfect UI<br/>
-  🎨 When I step away from the keyboard, you'll find me <b>drawing</b> — it keeps the creative side of my brain just as sharp as the technical one<br/>
-  🌱 Constantly exploring new tools across the <b>Laravel</b>, <b>React</b>, and <b>TypeScript</b> ecosystems<br/>
-  💬 Open to internships, collaborations, and interesting full-stack challenges
-</p>
-
-<br/>
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-**Languages & Core**
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,php&theme=dark" />
-
-<br/><br/>
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,laravel,bootstrap&theme=dark" />
-
-<br/><br/>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb&theme=dark" />
-
-<br/><br/>
-
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman&theme=dark" />
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### 📸 [Pixora](https://github.com/abderrahim1210)
-Final-year full-stack photography platform enabling users to showcase, share, and discover photography work through a modern, responsive interface.
-
-`Laravel` `React` `TypeScript` `Tailwind CSS` `PostgreSQL`
-
-</td>
-<td width="50%">
-
-### ☁️ [DeluxeUpload](https://github.com/abderrahim1210)
-A dedicated cloud storage and file management application built for secure, organized, and seamless file handling.
-
-`TypeScript` `Node.js` `Express` `MongoDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📚 [Bookly](https://github.com/abderrahim1210)
-An e-commerce online bookstore built to deliver a smooth shopping experience, from catalog browsing to checkout.
-
-`WordPress` `WooCommerce` `Elementor`
-
-</td>
-<td width="50%">
-
-### ✨ More on the way
-Currently building and refining new full-stack projects — check back for updates, or explore the pinned repositories below.
-
-`Always Building`
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abderrahim1210&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&bg_color=0d1117" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim1210&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1&text_color=c9d1d9&bg_color=0d1117" width="35%"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abderrahim1210&theme=tokyonight&hide_border=true&background=0D1117&ring=6366f1&fire=6366f1&currStreakLabel=6366f1" width="60%"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim1210&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6366f1&line=6366f1&point=ffffff" width="90%"/>
-
-</div>
-
-<br/>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/abderrahim1210">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="mailto:abderrahilkhaliali@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/abderrahim-khali-ali-b5865734b/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<em>💡 "Clean code always looks like it was written by someone who cares." — Robert C. Martin</em>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:1e3a8a&height=100&section=footer" width="100%"/>
-
-</div>
+### Design & Formatting Rules
+1. Keep it clean, minimalist, and scannable — avoid cluttered emoji spam or cheesy "visitor counter" widgets.
+2. Use a sleek dark-theme aesthetic with subtle blue accents (`#0078ff`).
+3. Include:
+   - A concise, high-impact hero header (name + tagline + short intro).
+   - An "About Me" section (short bullet points or 2–3 crisp lines).
+   - A categorized Tech Stack section using clean Shields.io badges (`style=for-the-badge` or `flat-square` with dark background).
+   - A "Featured Projects" section with brief descriptions, tech badges/tags, and repo links.
+   - GitHub Stats & Top Languages cards configured for dark mode with `0078ff` accent color (using `abderrahim1210` as username) and `hide_border=true`.
+   - A minimal "Connect" footer with badges/links.
+4. Output ONLY the raw, copy-paste-ready Markdown code for `README.md`.
