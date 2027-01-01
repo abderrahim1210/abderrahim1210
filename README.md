@@ -34,65 +34,18 @@
 
 ---
 
-## 🛠️ Tech Stack & Infrastructure
+## 🎯 Now Building & Focus
 
-<div align="center">
-
-**Frontend & UI**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,sass,bootstrap,html,css&theme=dark" alt="Frontend icons" />
-
-<br/><br/>
-
-**Backend & Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,postgres,mysql,mongodb,redis&theme=dark" alt="Backend and DB icons" />
-
-<br/><br/>
-
-**DevOps, Self-Hosting & Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,debian,linux,git,github,vscode,postman,cloudflare&theme=dark" alt="DevOps icons" />
-
-</div>
+- **Polishing `WallGo`:** real-time features, API guards, and batched queries.
+- **Open-Source:** shipping and documenting `goalerts` and `crumblet`.
+- **Next up:** exploring **Go (Golang)** for lightweight backend utilities.
 
 ---
 
-## 🚀 Featured Projects
+## 🏗️ System Architecture
 
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/abderrahim1210/wallgo">WallGo</a> <img src="https://img.shields.io/badge/Flagship-0078FF?style=flat-square" /></h3>
-      <p>Full-stack <b>real-time social platform</b> featuring messaging, audio/video calls, stories, reels, groups, pages, and scheduled/anonymous posts.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📸 <a href="https://github.com/abderrahim1210/pixora">Pixora</a> <a href="https://pixora-brf.pages.dev"><img src="https://img.shields.io/badge/Live%20Demo-10B981?style=flat-square&logo=cloudflarepages&logoColor=white" /></a></h3>
-      <p>Final-year <b>photography-sharing &amp; photo-editing marketplace</b> with OAuth, cloud media handling, and fast responsive UX.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/abderrahim1210/deluxeupload">DeluxeUpload</a></h3>
-      <p>Multilingual <b>cloud file storage &amp; sharing platform</b> built for organized uploads, downloads, and secure user management.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href
+```text
+React + TypeScript (Cloudflare Pages)
+        │
+        ▼  HTTPS / REST + Reverb WS
+Laravel API + PostgreSQL / Redis  ──▶  Tailscale Funnel (Debian Home Lab)
