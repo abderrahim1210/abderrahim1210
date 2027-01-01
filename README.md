@@ -1,83 +1,30 @@
-
-<!-- =============== PIXEL / ENGINEERING HERO =============== -->
-
-<div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:005FCC,100:0078FF&height=260&section=header&text=ABDERRAHIM%20KHALI%20ALI&fontSize=39&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%2F%20OPEN-SOURCE%20AUTHOR&descSize=13&descAlignY=58&animation=fadeIn"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EAF4FF,50:8CC5FF,100:0078FF&height=260&section=header&text=ABDERRAHIM%20KHALI%20ALI&fontSize=39&fontColor=071426&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%2F%20OPEN-SOURCE%20AUTHOR&descSize=13&descAlignY=58&animation=fadeIn"
-  />
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:005FCC,100:0078FF&height=260&section=header&text=ABDERRAHIM%20KHALI%20ALI&fontSize=39&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%2F%20OPEN-SOURCE%20AUTHOR&descSize=13&descAlignY=58&animation=fadeIn"
-    width="100%"
-    alt="Abderrahim Khali Ali — Full-Stack Developer"
-  />
-</picture>
-
-<br />
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=0078FF&center=true&vCenter=true&width=650&height=40&lines=Building+digital+products+with+Laravel+%26+React.;Crafting+open-source+tools+for+developers.;Exploring+Linux%2C+networking+%26+self-hosting."
-  alt="Developer introduction"
- />
-
-<br />
-
-<p>
+<p align="center">
   <a href="https://github.com/abderrahim1210">
-    <img src="https://img.shields.io/badge/GitHub-ABDIRRAHIM-0078FF?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="./assets/identity-card.png" width="100%" alt="Abderrahim Khali Ali, full-stack web developer in Morocco. Laravel, React, TypeScript, PostgreSQL." />
   </a>
-  <a href="https://www.npmjs.com/~abderrahim1210">
-    <img src="https://img.shields.io/badge/NPM-PACKAGES-0078FF?style=for-the-badge&logo=npm&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/BASED%20IN-MOROCCO-0078FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
-<br />
+<p align="center">
+  <a href="https://github.com/abderrahim1210">GitHub</a> ·
+  <a href="https://www.npmjs.com/~abderrahim1210">npm</a> ·
+  <a href="https://github.com/abderrahim1210/wallgo">WallGo</a> ·
+  <a href="https://pixora-brf.pages.dev">Pixora</a> ·
+  <a href="https://www.linkedin.com/in/abderrahim-khali-ali-b5865734b/">LinkedIn</a>
+</p>
 
-<table border="0">
-<tr>
-<td align="center" width="33%">
-  <h3>01</h3>
-  <strong>ENGINEERING</strong>
-  <br />
-  <sub>Full-stack products</sub>
-</td>
-<td align="center" width="33%">
-  <h3>02</h3>
-  <strong>OPEN SOURCE</strong>
-  <br />
-  <sub>Developer tooling</sub>
-</td>
-<td align="center" width="33%">
-  <h3>03</h3>
-  <strong>INFRASTRUCTURE</strong>
-  <br />
-  <sub>Self-hosted systems</sub>
-</td>
-</tr>
-</table>
+## Projects
 
-</div>
+**[WallGo](https://github.com/abderrahim1210/wallgo)**: real-time social platform with messaging, audio and video calls, stories and reels.<br>
+<sub>Laravel, React, TypeScript, PostgreSQL, Reverb, WebRTC</sub>
 
----
+**[Pixora](https://github.com/abderrahim1210/pixora)**: photography sharing and photo-editing marketplace. [Live demo](https://pixora-brf.pages.dev)<br>
+<sub>React, Laravel, MySQL, Cloudinary, Google OAuth, TanStack Query</sub>
 
-<!-- =============== ABOUT =============== -->
+**[DeluxeUpload](https://github.com/abderrahim1210/deluxeupload)**: multilingual file upload and sharing with user accounts.<br>
+<sub>PHP</sub>
 
-##  About Me
+## Open source
 
-I'm **Abderrahim Khali Ali**, a Full-Stack Web Developer from Morocco.
+**[goalerts](https://github.com/abderrahim1210/goalerts)**: promise-based alerts and form dialogs, zero dependencies. `npm install goalerts`
 
-I build modern web applications, develop open-source packages, and experiment with self-hosted infrastructure.
-
-**Primary focus:** Laravel · React · TypeScript
-
-**Education:** Specialized Technician in Digital Development — OFPPT ISTA (July 2026)
-
----
-
+**[crumblet](https://github.com/abderrahim1210/crumblet)**: tiny toast notifications with hold-to-confirm, zero dependencies. `npm install crumblet`
